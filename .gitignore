@@ -1,0 +1,6 @@
+kenv/
+dataset files/
+*.keras
+*.h5
+*.zip
+*.pkl
